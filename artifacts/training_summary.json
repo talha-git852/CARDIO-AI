@@ -1,0 +1,65 @@
+{
+  "dataset": {
+    "filename": "cardio_train.csv",
+    "rows_in_file": 70000,
+    "columns": [
+      "id",
+      "age",
+      "gender",
+      "height",
+      "weight",
+      "ap_hi",
+      "ap_lo",
+      "cholesterol",
+      "gluc",
+      "smoke",
+      "alco",
+      "active",
+      "cardio"
+    ]
+  },
+  "cleaning": {
+    "applied": true,
+    "limits": {
+      "height": [
+        120,
+        220
+      ],
+      "weight": [
+        30,
+        200
+      ],
+      "ap_hi": [
+        70,
+        250
+      ],
+      "ap_lo": [
+        40,
+        200
+      ]
+    },
+    "rows_removed": 1385,
+    "rows_used": 68615
+  },
+  "seed": 42,
+  "split": {
+    "train": 48030,
+    "validation": 10292,
+    "test": 10293
+  },
+  "features": [
+    "age",
+    "gender",
+    "height",
+    "weight",
+    "ap_hi",
+    "ap_lo",
+    "cholesterol",
+    "gluc",
+    "smoke",
+    "alco",
+    "active"
+  ],
+  "tuning_run": true,
+  "selected_model": "Random Forest"
+}

@@ -1,0 +1,1 @@
+Place the ZIP downloaded from Kaggle here and extract its required files directly into this folder. Required files: cardio_model.joblib, model_metadata.json, feature_schema.json, model_metrics.json, training_summary.json. No trained model is included yet because the real dataset and Kaggle execution are unavailable.

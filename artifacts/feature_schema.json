@@ -1,0 +1,59 @@
+{
+  "artifact_version": "1.0",
+  "feature_names": [
+    "age",
+    "gender",
+    "height",
+    "weight",
+    "ap_hi",
+    "ap_lo",
+    "cholesterol",
+    "gluc",
+    "smoke",
+    "alco",
+    "active"
+  ],
+  "feature_order": [
+    "age",
+    "gender",
+    "height",
+    "weight",
+    "ap_hi",
+    "ap_lo",
+    "cholesterol",
+    "gluc",
+    "smoke",
+    "alco",
+    "active"
+  ],
+  "age_input_unit": "years",
+  "categorical_values": {
+    "gender": [
+      1,
+      2
+    ],
+    "cholesterol": [
+      1,
+      2,
+      3
+    ],
+    "gluc": [
+      1,
+      2,
+      3
+    ],
+    "smoke": [
+      0,
+      1
+    ],
+    "alco": [
+      0,
+      1
+    ],
+    "active": [
+      0,
+      1
+    ]
+  },
+  "source_age_conversion": "age days / 365.25 when median input age is greater than 365"
+}

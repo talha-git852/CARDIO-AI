@@ -1,0 +1,12 @@
+feature,importance_mean,importance_std
+ap_hi,0.1258,0.0031
+cholesterol,0.0276,0.0019
+age,0.0238,0.0026
+active,0.0064,0.001
+ap_lo,0.0039,0.0009
+height,0.0026,0.0008
+alco,0.0026,0.0003
+gender,0.0016,0.0007
+weight,0.0012,0.0026
+smoke,0.0005,0.0006
+gluc,0.0001,0.0011
